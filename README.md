@@ -1,6 +1,6 @@
 # nanoSD1.5
 
-一个用于学习 Stable Diffusion v1.5 训练流程的最小化条件 U-Net 项目。项目冻结 SD v1.5 的 VAE 和 CLIP text encoder，只训练自定义的 `NanoConditionalUNet`，在本地 833 张 Pokemon caption 数据上做小规模文本条件图像生成实验。
+一个用于学习 Stable Diffusion v1.5 的最小化条件 U-Net 项目。项目冻结 SD v1.5 的 VAE 和 CLIP text encoder，从0-1训练 `NanoConditionalUNet`，在本地 833 张 Pokemon caption 数据上做小规模文本条件图像生成实验。
 
 ## 效果展示
 
@@ -15,12 +15,9 @@
 ## 项目特点
 
 - 使用 `diffusers` 加载 SD v1.5 的 VAE、CLIP tokenizer 和 CLIP text encoder。
-- 冻结 VAE 与文本编码器，只训练一个教学版条件 U-Net。
-- U-Net 输入输出保持 SD latent 形状：`[batch, 4, height, width]`。
+- 冻结 VAE 与文本编码器，只训练条件 U-Net。
 - 支持 timestep embedding、ResNet block、down/up sample、skip connection。
 - 在较低分辨率层和 bottleneck 中加入 `SpatialTransformer`，通过 cross-attention 注入文本条件。
-- 训练前会预计算图像 latent 和文本 embedding，减少训练循环中的重复编码开销。
-- 支持 checkpoint、resume、定期采样和训练结束采样。
 
 ## 目录结构
 
@@ -41,6 +38,12 @@
         |-- dataset_info.json
         `-- images/
 ```
+
+## 个人收获
+
+**我了解了Unet网络的一些特点以及代码到底怎么看，什么是卷积层，skip连接，交叉注意力,自注意力，以及落到代码上该怎么实现。也算是半步入门生成模型了。**
+
+# 以下内容是部署的操作
 
 ## 环境准备
 
