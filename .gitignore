@@ -1,0 +1,60 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.ipynb_checkpoints/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.token
+*.key
+
+# Training outputs and model artifacts
+outputs/
+checkpoints/
+runs/
+logs/
+wandb/
+tensorboard/
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Large downloaded dataset/model caches
+.cache/
+cache/
+hf_cache/
+huggingface_cache/
+data/**/*.parquet
+data/**/*.arrow
+
+# Generated scratch files
+tmp/
+temp/
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

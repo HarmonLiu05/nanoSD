@@ -1,0 +1,10 @@
+{
+  "repo_id": "reach-vb/pokemon-blip-captions",
+  "filename": "data/train-00000-of-00001-566cc9b19d7203f8.parquet",
+  "parquet_cache_path": "C:\\Users\\liuhe\\.cache\\huggingface\\hub\\datasets--reach-vb--pokemon-blip-captions\\snapshots\\3790f29981f74ca26bf11662048342e19c5b615e\\data\\train-00000-of-00001-566cc9b19d7203f8.parquet",
+  "output_dir": "C:\\Users\\liuhe\\Downloads\\learn\\nano_sd_v15_unet\\data\\hf_pokemon_captions_833",
+  "num_examples": 833,
+  "image_size": 256,
+  "image_column": "image",
+  "text_column": "text"
+}

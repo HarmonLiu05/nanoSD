@@ -1,0 +1,25 @@
+name: nano-sd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - pip
+  - pip:
+      - diffusers
+      - transformers
+      - accelerate
+      - safetensors
+      - pillow
+      - numpy
+      - pandas
+      - pyarrow
+      - matplotlib
+      - jupyter
+      - ipykernel
+      - ipywidgets
+      - huggingface_hub

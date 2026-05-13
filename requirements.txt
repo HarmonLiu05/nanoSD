@@ -1,0 +1,13 @@
+diffusers
+transformers
+accelerate
+safetensors
+pillow
+numpy
+pandas
+pyarrow
+matplotlib
+jupyter
+ipykernel
+ipywidgets
+huggingface_hub
